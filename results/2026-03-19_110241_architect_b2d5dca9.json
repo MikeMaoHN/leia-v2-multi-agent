@@ -1,0 +1,9 @@
+{
+  "task_id": "b2d5dca9-59f2-4b37-87a0-349b51175ef3",
+  "agent_role": "architect",
+  "status": "FAILED",
+  "output": "",
+  "duration_ms": 5,
+  "error": "run() got an unexpected keyword argument 'cpus'",
+  "timestamp": "2026-03-19T11:02:41.566060"
+}

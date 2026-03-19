@@ -1,0 +1,301 @@
+2026-03-19T12:29:38: Traceback (most recent call last):
+2026-03-19T12:29:38:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:38:     from aiohttp import web
+2026-03-19T12:29:38: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:38: Traceback (most recent call last):
+2026-03-19T12:29:38:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:38:     from aiohttp import web
+2026-03-19T12:29:38: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:38: Traceback (most recent call last):
+2026-03-19T12:29:38:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:38:     from aiohttp import web
+2026-03-19T12:29:38: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:39: Traceback (most recent call last):
+2026-03-19T12:29:39:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:39:     from aiohttp import web
+2026-03-19T12:29:39: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:39: Traceback (most recent call last):
+2026-03-19T12:29:39:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:39:     from aiohttp import web
+2026-03-19T12:29:39: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:40: Traceback (most recent call last):
+2026-03-19T12:29:40:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:40:     from aiohttp import web
+2026-03-19T12:29:40: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:41: Traceback (most recent call last):
+2026-03-19T12:29:41:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:41:     from aiohttp import web
+2026-03-19T12:29:41: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:42: Traceback (most recent call last):
+2026-03-19T12:29:42:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:42:     from aiohttp import web
+2026-03-19T12:29:42: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:44: Traceback (most recent call last):
+2026-03-19T12:29:44:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:44:     from aiohttp import web
+2026-03-19T12:29:44: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:29:47: Traceback (most recent call last):
+2026-03-19T12:29:47:   File "/data/leia-v2/leia_api_server.py", line 20, in <module>
+2026-03-19T12:29:47:     from aiohttp import web
+2026-03-19T12:29:47: ModuleNotFoundError: No module named 'aiohttp'
+2026-03-19T12:30:59: 2026-03-19 12:30:59,799 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:30:59: Traceback (most recent call last):
+2026-03-19T12:30:59:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:30:59:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:30:59:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:30:59:     loop.run_until_complete(main_task)
+2026-03-19T12:30:59:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:30:59:     return future.result()
+2026-03-19T12:30:59:            ^^^^^^^^^^^^^^^
+2026-03-19T12:30:59: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:00: 2026-03-19 12:31:00,420 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:00: Traceback (most recent call last):
+2026-03-19T12:31:00:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:00:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:00:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:00:     loop.run_until_complete(main_task)
+2026-03-19T12:31:00:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:00:     return future.result()
+2026-03-19T12:31:00:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:00: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:01: 2026-03-19 12:31:01,051 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:01: Traceback (most recent call last):
+2026-03-19T12:31:01:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:01:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:01:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:01:     loop.run_until_complete(main_task)
+2026-03-19T12:31:01:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:01:     return future.result()
+2026-03-19T12:31:01:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:01: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:01: 2026-03-19 12:31:01,752 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:01: Traceback (most recent call last):
+2026-03-19T12:31:01:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:01:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:01:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:01:     loop.run_until_complete(main_task)
+2026-03-19T12:31:01:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:01:     return future.result()
+2026-03-19T12:31:01:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:01: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:02: 2026-03-19 12:31:02,570 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:02: Traceback (most recent call last):
+2026-03-19T12:31:02:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:02:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:02:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:02:     loop.run_until_complete(main_task)
+2026-03-19T12:31:02:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:02:     return future.result()
+2026-03-19T12:31:02:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:02: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:03: 2026-03-19 12:31:03,560 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:03: Traceback (most recent call last):
+2026-03-19T12:31:03:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:03:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:03:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:03:     loop.run_until_complete(main_task)
+2026-03-19T12:31:03:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:03:     return future.result()
+2026-03-19T12:31:03:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:03: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:04: 2026-03-19 12:31:04,797 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:04: Traceback (most recent call last):
+2026-03-19T12:31:04:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:04:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:04:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:04:     loop.run_until_complete(main_task)
+2026-03-19T12:31:04:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:04:     return future.result()
+2026-03-19T12:31:04:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:04: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:06: 2026-03-19 12:31:06,433 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:06: Traceback (most recent call last):
+2026-03-19T12:31:06:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:06:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:06:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:06:     loop.run_until_complete(main_task)
+2026-03-19T12:31:06:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:06:     return future.result()
+2026-03-19T12:31:06:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:06: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:08: 2026-03-19 12:31:08,632 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:08: Traceback (most recent call last):
+2026-03-19T12:31:08:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:08:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:08:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:08:     loop.run_until_complete(main_task)
+2026-03-19T12:31:08:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:08:     return future.result()
+2026-03-19T12:31:08:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:08: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:31:11: 2026-03-19 12:31:11,664 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:31:11: Traceback (most recent call last):
+2026-03-19T12:31:11:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:31:11:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:31:11:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:31:11:     loop.run_until_complete(main_task)
+2026-03-19T12:31:11:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:31:11:     return future.result()
+2026-03-19T12:31:11:            ^^^^^^^^^^^^^^^
+2026-03-19T12:31:11: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:04: 2026-03-19 12:35:04,209 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:04: Traceback (most recent call last):
+2026-03-19T12:35:04:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:04:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:04:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:04:     loop.run_until_complete(main_task)
+2026-03-19T12:35:04:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:04:     return future.result()
+2026-03-19T12:35:04:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:04: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:04: 2026-03-19 12:35:04,815 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:04: Traceback (most recent call last):
+2026-03-19T12:35:04:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:04:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:04:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:04:     loop.run_until_complete(main_task)
+2026-03-19T12:35:04:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:04:     return future.result()
+2026-03-19T12:35:04:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:04: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:05: 2026-03-19 12:35:05,445 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:05: Traceback (most recent call last):
+2026-03-19T12:35:05:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:05:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:05:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:05:     loop.run_until_complete(main_task)
+2026-03-19T12:35:05:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:05:     return future.result()
+2026-03-19T12:35:05:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:05: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:06: 2026-03-19 12:35:06,146 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:06: Traceback (most recent call last):
+2026-03-19T12:35:06:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:06:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:06:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:06:     loop.run_until_complete(main_task)
+2026-03-19T12:35:06:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:06:     return future.result()
+2026-03-19T12:35:06:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:06: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:06: 2026-03-19 12:35:06,953 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:06: Traceback (most recent call last):
+2026-03-19T12:35:06:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:06:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:06:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:06:     loop.run_until_complete(main_task)
+2026-03-19T12:35:06:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:06:     return future.result()
+2026-03-19T12:35:06:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:06: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:07: 2026-03-19 12:35:07,936 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:07: Traceback (most recent call last):
+2026-03-19T12:35:07:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:07:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:07:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:07:     loop.run_until_complete(main_task)
+2026-03-19T12:35:07:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:07:     return future.result()
+2026-03-19T12:35:07:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:07: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:09: 2026-03-19 12:35:09,228 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:09: Traceback (most recent call last):
+2026-03-19T12:35:09:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:09:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:09:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:09:     loop.run_until_complete(main_task)
+2026-03-19T12:35:09:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:09:     return future.result()
+2026-03-19T12:35:09:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:09: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:10: 2026-03-19 12:35:10,851 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:10: Traceback (most recent call last):
+2026-03-19T12:35:10:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:10:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:10:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:10:     loop.run_until_complete(main_task)
+2026-03-19T12:35:10:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:10:     return future.result()
+2026-03-19T12:35:10:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:10: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:13: 2026-03-19 12:35:13,056 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:13: Traceback (most recent call last):
+2026-03-19T12:35:13:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:13:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:13:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:13:     loop.run_until_complete(main_task)
+2026-03-19T12:35:13:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:13:     return future.result()
+2026-03-19T12:35:13:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:13: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:16: 2026-03-19 12:35:16,101 - __main__ - INFO - Starting Leia API Server on port 8080
+2026-03-19T12:35:16: Traceback (most recent call last):
+2026-03-19T12:35:16:   File "/data/leia-v2/leia_api_server.py", line 149, in <module>
+2026-03-19T12:35:16:     web.run_app(create_app(), host="0.0.0.0", port=port)
+2026-03-19T12:35:16:   File "/usr/local/lib/python3.12/dist-packages/aiohttp/web.py", line 517, in run_app
+2026-03-19T12:35:16:     loop.run_until_complete(main_task)
+2026-03-19T12:35:16:   File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+2026-03-19T12:35:16:     return future.result()
+2026-03-19T12:35:16:            ^^^^^^^^^^^^^^^
+2026-03-19T12:35:16: OSError: [Errno 98] error while attempting to bind on address ('0.0.0.0', 8080): address already in use
+2026-03-19T12:35:30: 2026-03-19 12:35:30,495 - __main__ - INFO - Starting Leia API Server on port 8088
+2026-03-19T12:35:46: 2026-03-19 12:35:46,683 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:12:35:46 +0800] "GET /health HTTP/1.1" 200 219 "-" "curl/8.5.0"
+2026-03-19T12:39:18: 2026-03-19 12:39:18,001 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:12:39:18 +0800] "GET /health HTTP/1.1" 200 218 "-" "curl/8.5.0"
+2026-03-19T12:39:18: 2026-03-19 12:39:18,185 - leia_orchestrator_v2 - INFO - Docker is available
+2026-03-19T12:39:18: 2026-03-19 12:39:18,281 - leia_orchestrator_v2 - INFO - Connected to Redis at localhost:6379
+2026-03-19T12:39:18: 2026-03-19 12:39:18,426 - leia_orchestrator_v2 - INFO - Connected to MinIO at localhost:9000
+2026-03-19T12:39:18: 2026-03-19 12:39:18,430 - leia_orchestrator_v2 - INFO - Discovered worker: leia-architect id=2af7b0b4c5df
+2026-03-19T12:39:18: 2026-03-19 12:39:18,431 - leia_orchestrator_v2 - INFO - Discovered worker: leia-coder id=e7ffda032dce
+2026-03-19T12:39:18: 2026-03-19 12:39:18,433 - leia_orchestrator_v2 - INFO - Discovered worker: leia-researcher id=171d848a4540
+2026-03-19T12:39:18: 2026-03-19 12:39:18,435 - leia_orchestrator_v2 - INFO - Discovered worker: leia-reviewer id=7d2e9b94ab72
+2026-03-19T12:39:18: 2026-03-19 12:39:18,435 - leia_orchestrator_v2 - INFO - Leia Orchestrator v2.1 initialized
+2026-03-19T12:39:18: 2026-03-19 12:39:18,437 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:12:39:18 +0800] "GET /status HTTP/1.1" 200 983 "-" "curl/8.5.0"
+2026-03-19T12:39:30: 2026-03-19 12:39:30,245 - __main__ - INFO - [API] dispatch role=architect task=用一句话描述你的角色
+2026-03-19T12:39:30: 2026-03-19 12:39:30,245 - leia_orchestrator_v2 - INFO - Dispatching task to architect (task_id: 8ad79e71-cbf1-4465-b36b-8c3c441b34e4)
+2026-03-19T12:39:30: 2026-03-19 12:39:30,250 - leia_orchestrator_v2 - INFO - Saved context context-8ad79e71-cbf1-4465-b36b-8c3c441b34e4 to MinIO (108 bytes)
+2026-03-19T12:40:10: 2026-03-19 12:40:10,053 - leia_orchestrator_v2 - INFO - Cleaned up context context-8ad79e71-cbf1-4465-b36b-8c3c441b34e4 from MinIO
+2026-03-19T12:40:10: 2026-03-19 12:40:10,055 - leia_orchestrator_v2 - INFO - Saved result to /data/leia-v2/results/2026-03-19_124010_architect_8ad79e71.json
+2026-03-19T12:40:10: 2026-03-19 12:40:10,056 - leia_orchestrator_v2 - INFO - Task 8ad79e71-cbf1-4465-b36b-8c3c441b34e4 completed in 39802ms [SUCCESS]
+2026-03-19T12:40:10: 2026-03-19 12:40:10,056 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:12:39:30 +0800] "POST /dispatch HTTP/1.1" 200 3940 "-" "curl/8.5.0"
+2026-03-19T12:46:12: 2026-03-19 12:46:12,868 - __main__ - INFO - Starting Leia API Server on port 8088
+2026-03-19T12:47:12: 2026-03-19 12:47:12,301 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:12:47:12 +0800] "GET /health HTTP/1.1" 200 217 "-" "curl/8.5.0"
+2026-03-19T12:47:12: 2026-03-19 12:47:12,449 - leia_orchestrator_v2 - INFO - Docker is available
+2026-03-19T12:47:12: 2026-03-19 12:47:12,449 - leia_orchestrator_v2 - INFO - On-demand mode: idle_timeout=300s, check_interval=60s
+2026-03-19T12:47:12: 2026-03-19 12:47:12,544 - leia_orchestrator_v2 - INFO - Connected to Redis at localhost:6379
+2026-03-19T12:47:12: 2026-03-19 12:47:12,689 - leia_orchestrator_v2 - INFO - Connected to MinIO at localhost:9000
+2026-03-19T12:47:12: 2026-03-19 12:47:12,692 - leia_orchestrator_v2 - INFO - Discovered worker: leia-architect id=2af7b0b4c5df
+2026-03-19T12:47:12: 2026-03-19 12:47:12,694 - leia_orchestrator_v2 - INFO - Discovered worker: leia-coder id=e7ffda032dce
+2026-03-19T12:47:12: 2026-03-19 12:47:12,695 - leia_orchestrator_v2 - INFO - Discovered worker: leia-researcher id=171d848a4540
+2026-03-19T12:47:12: 2026-03-19 12:47:12,697 - leia_orchestrator_v2 - INFO - Discovered worker: leia-reviewer id=7d2e9b94ab72
+2026-03-19T12:47:12: 2026-03-19 12:47:12,697 - leia_orchestrator_v2 - INFO - Leia Orchestrator v2.2 initialized (idle_timeout=300s)
+2026-03-19T12:47:12: 2026-03-19 12:47:12,699 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:12:47:12 +0800] "GET /status HTTP/1.1" 200 991 "-" "curl/8.5.0"
+2026-03-19T13:01:14: 2026-03-19 13:01:14,708 - __main__ - INFO - Starting Leia API Server v2.2 on port 8088
+2026-03-19T13:01:18: 2026-03-19 13:01:18,260 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:13:01:18 +0800] "GET /health HTTP/1.1" 200 219 "-" "curl/8.5.0"
+2026-03-19T13:01:18: 2026-03-19 13:01:18,398 - leia_orchestrator_v2 - INFO - Docker is available
+2026-03-19T13:01:18: 2026-03-19 13:01:18,398 - leia_orchestrator_v2 - INFO - On-demand mode: idle_timeout=300s, check_interval=60s
+2026-03-19T13:01:18: 2026-03-19 13:01:18,507 - leia_orchestrator_v2 - INFO - Connected to Redis at localhost:6379
+2026-03-19T13:01:18: 2026-03-19 13:01:18,672 - leia_orchestrator_v2 - INFO - Connected to MinIO at localhost:9000
+2026-03-19T13:01:18: 2026-03-19 13:01:18,675 - leia_orchestrator_v2 - INFO - Discovered worker: leia-architect id=2af7b0b4c5df
+2026-03-19T13:01:18: 2026-03-19 13:01:18,677 - leia_orchestrator_v2 - INFO - Discovered worker: leia-coder id=e7ffda032dce
+2026-03-19T13:01:18: 2026-03-19 13:01:18,679 - leia_orchestrator_v2 - INFO - Discovered worker: leia-researcher id=171d848a4540
+2026-03-19T13:01:18: 2026-03-19 13:01:18,681 - leia_orchestrator_v2 - INFO - Discovered worker: leia-reviewer id=7d2e9b94ab72
+2026-03-19T13:01:18: 2026-03-19 13:01:18,681 - leia_orchestrator_v2 - INFO - Leia Orchestrator v2.2 initialized (idle_timeout=300s)
+2026-03-19T13:01:18: 2026-03-19 13:01:18,683 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:13:01:18 +0800] "GET /status HTTP/1.1" 200 1173 "-" "curl/8.5.0"
+2026-03-19T13:02:17: 2026-03-19 13:02:17,655 - __main__ - INFO - [API] dispatch role=coder task=写一个 Python hello world
+2026-03-19T13:02:17: 2026-03-19 13:02:17,655 - leia_orchestrator_v2 - INFO - Idle monitor task started
+2026-03-19T13:02:17: 2026-03-19 13:02:17,655 - leia_orchestrator_v2 - INFO - Dispatching task to coder (task_id: c5c58da2-1e5e-4855-89b0-7c1714376bb8)
+2026-03-19T13:02:17: 2026-03-19 13:02:17,662 - leia_orchestrator_v2 - INFO - Saved context context-c5c58da2-1e5e-4855-89b0-7c1714376bb8 to MinIO (81 bytes)
+2026-03-19T13:02:17: 2026-03-19 13:02:17,670 - leia_orchestrator_v2 - INFO - Idle monitor started (timeout=300s, interval=60s)
+2026-03-19T13:02:23: 2026-03-19 13:02:23,320 - leia_orchestrator_v2 - INFO - Task c5c58da2-1e5e-4855-89b0-7c1714376bb8 completed in 5660ms [SUCCESS]
+2026-03-19T13:02:23: 2026-03-19 13:02:23,321 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:13:02:17 +0800] "POST /dispatch HTTP/1.1" 200 1350 "-" "curl/8.5.0"
+2026-03-19T13:02:28: 2026-03-19 13:02:28,339 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:13:02:28 +0800] "GET /status HTTP/1.1" 200 1182 "-" "curl/8.5.0"
+2026-03-19T13:07:17: 2026-03-19 13:07:17,953 - leia_orchestrator_v2 - INFO - [architect] Container 2af7b0b4c5df idle 359s (threshold=300s), destroying
+2026-03-19T13:07:28: 2026-03-19 13:07:28,149 - leia_orchestrator_v2 - INFO - Destroyed worker 2af7b0b4c5df
+2026-03-19T13:07:28: 2026-03-19 13:07:28,149 - leia_orchestrator_v2 - INFO - [researcher] Container 171d848a4540 idle 359s (threshold=300s), destroying
+2026-03-19T13:07:38: 2026-03-19 13:07:38,337 - leia_orchestrator_v2 - INFO - Destroyed worker 171d848a4540
+2026-03-19T13:07:38: 2026-03-19 13:07:38,337 - leia_orchestrator_v2 - INFO - [reviewer] Container 7d2e9b94ab72 idle 359s (threshold=300s), destroying
+2026-03-19T13:07:48: 2026-03-19 13:07:48,540 - leia_orchestrator_v2 - INFO - Destroyed worker 7d2e9b94ab72
+2026-03-19T13:08:48: 2026-03-19 13:08:48,599 - leia_orchestrator_v2 - INFO - [coder] Container e7ffda032dce idle 385s (threshold=300s), destroying
+2026-03-19T13:08:58: 2026-03-19 13:08:58,807 - leia_orchestrator_v2 - INFO - Destroyed worker e7ffda032dce
+2026-03-19T13:40:17: 2026-03-19 13:40:17,860 - aiohttp.access - INFO - 127.0.0.1 [19/Mar/2026:13:40:17 +0800] "GET /health HTTP/1.1" 200 218 "-" "curl/8.5.0"
+2026-03-19T16:56:12: 2026-03-19 16:56:12,682 - __main__ - INFO - Starting Leia API Server v2.2 on port 8088

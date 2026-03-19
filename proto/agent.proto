@@ -1,0 +1,116 @@
+syntax = "proto3";
+
+package leia.agent.v2;
+
+service AgentWorker {
+  // Task execution (Unary)
+  rpc ExecuteTask(TaskRequest) returns (TaskResponse);
+  
+  // Context streaming (Stream)
+  rpc StreamContext(ContextRequest) returns (stream ContextChunk);
+  
+  // Health check
+  rpc HealthCheck(HealthRequest) returns (HealthResponse);
+  
+  // Skill execution
+  rpc ExecuteSkill(SkillRequest) returns (SkillResponse);
+  
+  // Memory retrieval
+  rpc RetrieveMemory(MemoryRequest) returns (MemoryResponse);
+}
+
+// Standard health check service (gRPC health checking protocol)
+service Health {
+  rpc Check(HealthCheckRequest) returns (HealthCheckResponse);
+  rpc Watch(HealthCheckRequest) returns (stream HealthCheckResponse);
+}
+
+message TaskRequest {
+  string task_id = 1;
+  string context_key = 2;  // MinIO Key
+  repeated string skills = 3;
+  map<string, string> parameters = 4;
+  int64 timeout_seconds = 5;
+}
+
+message TaskResponse {
+  string task_id = 1;
+  string status = 2;  // SUCCESS, FAILED, TIMEOUT
+  string result = 3;
+  string error_message = 4;
+  int64 execution_time_ms = 5;
+}
+
+message ContextRequest {
+  string task_id = 1;
+  string context_key = 2;
+  string fragment_key = 3;
+  int64 offset = 4;
+  int64 length = 5;
+}
+
+message ContextChunk {
+  bytes data = 1;
+  int64 offset = 2;
+  bool is_last_chunk = 3;
+}
+
+message HealthRequest {
+  string service = 1;
+}
+
+message HealthResponse {
+  enum ServingStatus {
+    UNKNOWN = 0;
+    SERVING = 1;
+    NOT_SERVING = 2;
+    SERVICE_UNKNOWN = 3;
+  }
+  ServingStatus status = 1;
+  string message = 2;
+}
+
+message SkillRequest {
+  string skill_name = 1;
+  map<string, string> parameters = 2;
+  string context_key = 3;
+}
+
+message SkillResponse {
+  string result = 1;
+  string error_message = 2;
+  bool success = 3;
+}
+
+message MemoryRequest {
+  string query = 1;
+  int32 top_k = 2;
+  map<string, string> filters = 3;
+}
+
+message MemoryResponse {
+  repeated MemoryItem items = 1;
+  string error_message = 2;
+}
+
+message MemoryItem {
+  string id = 1;
+  string content = 2;
+  float similarity_score = 3;
+  map<string, string> metadata = 4;
+}
+
+// Health check messages
+message HealthCheckRequest {
+  string service = 1;
+}
+
+message HealthCheckResponse {
+  enum ServingStatus {
+    UNKNOWN = 0;
+    SERVING = 1;
+    NOT_SERVING = 2;
+    SERVICE_UNKNOWN = 3;
+  }
+  ServingStatus status = 1;
+}

@@ -1,0 +1,9 @@
+{
+  "task_id": "488ddd35-3fa9-4006-9461-368fb4e2b719",
+  "agent_role": "architect",
+  "status": "FAILED",
+  "output": "",
+  "duration_ms": 250,
+  "error": "500 Server Error for http+docker://localhost/v1.50/containers/1d342d37c50bec3b2b0b08c5536935ead785b9d8bbcc041eb073cfba1aa9ab51/start: Internal Server Error (\"failed to set up container networking: driver failed programming external connectivity on endpoint worker-architect-7204ea20 (9136f805d9c79a73de2a0f04362e5743aa2b4b1a6013055f7cc451e58fe742b6): Bind for 0.0.0.0:50051 failed: port is already allocated\")",
+  "timestamp": "2026-03-19T11:03:45.843753"
+}

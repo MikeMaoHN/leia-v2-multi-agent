@@ -1,0 +1,10 @@
+allowed_tools:
+  - "search_web"
+  - "calc_expression"
+  - "fetch_url"
+  - "read_file"
+denied_tools:
+  - "exec_shell"
+  - "write_file"
+  - "delete_file"
+audit_log: true
